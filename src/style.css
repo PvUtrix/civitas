@@ -781,3 +781,16 @@ summary {
 
 .proposal-comparison {min-width: 790px;}
 .proposal-comparison td,.proposal-comparison th {vertical-align:top;}
+
+.header-actions, .repo-link {
+  display: flex;
+  align-items: center;
+}
+.header-actions { gap: 12px; flex-shrink: 0; }
+.repo-link { gap: 5px; min-height: 40px; font-size: 13px; font-weight: 600; color: #215f45; }
+.repo-link:hover { text-decoration: underline; }
+@media (max-width: 600px) {
+  .header-actions { gap: 8px; }
+  .crumb { min-width: 0; }
+  .crumb > span, .crumb > svg { display: none; }
+}

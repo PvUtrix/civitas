@@ -25,6 +25,7 @@ import {
   Leaf,
   ChevronLeft,
   BookOpen,
+  Github,
   CheckCircle2,
   Percent,
 } from "lucide-react";
@@ -235,10 +236,12 @@ function App() {
             <ChevronRight size={13} />
             <b>{title}</b>
           </div>
-          <span className="sim">
-            <i />
-            2047 simulation
-          </span>
+          <div className="header-actions">
+            <a className="repo-link" href="https://github.com/PvUtrix/civitas">
+              <Github size={16} aria-hidden="true" /> GitHub
+            </a>
+            <span className="sim"><i />2047 simulation</span>
+          </div>
         </header>
         <main>
           {page === "overview" ? (
@@ -468,7 +471,7 @@ function App() {
           <footer>
             <Globe2 size={14} /> Fictional 2047 simulation · No legal or tax
             effect{" "}
-            <a href="https://github.com/PvUtrix/civitas">
+            <a href="https://github.com/PvUtrix/civitas#readme">
               <BookOpen size={14} /> Project documents
             </a>
           </footer>
