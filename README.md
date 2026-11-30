@@ -27,6 +27,8 @@ Open the marketplace, compare Aurora, Nordia and Liberta, and review a social co
 
 The original stories describe 23 offers. The prototype implements the three specified alternatives. Values matches, rates, allocations, governance figures and stewardship proposals are illustrative. Solaria’s rate and service scores are sample inputs. The manifesto and governance documents distinguish agreed principles from proposed mechanisms and open questions.
 
+Citizen profile lets you weight 16 values and preview the resulting society rankings. The tax simulator breaks annual contributions into 12 services. In the territory marketplace you can submit a fictional plan, simulate each ward’s ballot, and finalize a stewardship round. Two of the three wards must support an operator to award the demo mandate. The governance dashboard reports quarterly membership flows, departures, finances and service outcomes for each society. Its illustrative aggregates are independent of your browser’s individual demo actions.
+
 ## Test and deploy
 
 Run `npm run build`, `npx playwright install chromium`, then `npm test`. The browser suite runs against the built site and covers navigation, selection, taxes, confirmation, history, residence and mobile navigation. To use an existing Google Chrome installation, run `PLAYWRIGHT_CHANNEL=chrome npm test`.

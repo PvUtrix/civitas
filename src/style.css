@@ -733,3 +733,51 @@ td a {
     font-size: 40px;
   }
 }
+
+.priority-grid,
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 0 24px;
+}
+.priority-grid output {
+  float: right;
+  color: #276645;
+  font-variant-numeric: tabular-nums;
+}
+.panel input:not([type="range"]):not([type="checkbox"]) {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  border: 1px solid #becbbe;
+  border-radius: 5px;
+  padding: 9px 12px;
+  margin: 5px 0 12px;
+  background: white;
+}
+.group-head {
+  background: #eff4ed;
+  color: #24583f;
+}
+.panel .votes {
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+.panel h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 16px;
+}
+.panel table td,
+.panel table th {
+  overflow-wrap: anywhere;
+}
+.inline-link,
+summary {
+  color: #215f45;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.proposal-comparison {min-width: 790px;}
+.proposal-comparison td,.proposal-comparison th {vertical-align:top;}

@@ -39,6 +39,10 @@ import {
   type Society,
   type Entry,
 } from "./model";
+import { Values, loadValues, rankedSocieties } from "./Values";
+import { Budget } from "./Budget";
+import { Territory } from "./Territory";
+import { Dashboard } from "./Dashboard";
 import { Research } from "./Research";
 import "./style.css";
 
@@ -126,14 +130,16 @@ function App() {
     window.addEventListener("hashchange", nav);
     return () => window.removeEventListener("hashchange", nav);
   }, []);
-  const current = societies.find(
+  const [weights, setWeights] = useState(loadValues);
+  const ranked = rankedSocieties(weights);
+  const current = ranked.find(
     (s) => s.name === (entries.at(-1)?.to || "Solaria"),
   )!;
   const residence =
     entries.filter((e) => e.mode === modes[1]).at(-1)?.to || "Solaria";
   const [page, name] = route.split("/"),
-    selected = societies.find((s) => s.name === name);
-  const alt = societies.filter((s) => s !== current);
+    selected = ranked.find((s) => s.name === name);
+  const alt = ranked.filter((s) => s !== current);
   const navPage = page === "review" ? "market" : page;
   const item = routes.find((r) => r[0] === navPage);
   const title =
@@ -324,7 +330,10 @@ function App() {
                 <>
                   <p className="lead">
                     Compare fictional societies against your values and review
-                    their terms.
+                    their terms.{" "}
+                    <a className="inline-link" href="#profile">
+                      Edit your value priorities
+                    </a>
                   </p>
                   <div className="cards">
                     {alt.map((s) => (
@@ -433,15 +442,7 @@ function App() {
                     priorities.
                   </p>
                   <Passport current={current} />
-                  <Fact
-                    title="Personal values"
-                    rows={[
-                      ["Expression", "100%"],
-                      ["Justice", "95%"],
-                      ["Sustainability", "90%"],
-                      ["Enterprise", "85%"],
-                    ]}
-                  />
+                  <Values weights={weights} onSave={setWeights} />
                 </>
               ) : page === "contract" ? (
                 <>
@@ -451,8 +452,12 @@ function App() {
                   <Terms s={current} />
                   {button("Review membership history", "history")}
                 </>
-              ) : ["dashboard", "territory", "code"].includes(page) ? (
-                <Research page={page} />
+              ) : page === "dashboard" ? (
+                <Dashboard initial={current.name} />
+              ) : page === "territory" ? (
+                <Territory />
+              ) : page === "code" ? (
+                <Research />
               ) : (
                 <p>
                   Return to the <a href="#overview">registry overview</a>.
@@ -658,6 +663,7 @@ function Tax({ initial }: { initial: Society }) {
           ["Net income", money(income - tax)],
         ]}
       />
+      <Budget society={s.name} tax={tax} />
     </>
   );
 }
