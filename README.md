@@ -31,7 +31,7 @@ The original stories describe 23 offers. The prototype implements the three spec
 
 Run `npm run build`, `npx playwright install chromium`, then `npm test`. The browser suite runs against the built site and covers navigation, selection, taxes, confirmation, history, residence and mobile navigation. To use an existing Google Chrome installation, run `PLAYWRIGHT_CHANNEL=chrome npm test`.
 
-The Pages workflow builds and tests pushes to `main` before deploying the generated `dist` directory. Select **GitHub Actions** as the repository’s Pages source.
+GitHub Pages serves the root of the `gh-pages` branch. After building and testing a release from `main`, publish the contents of `dist/` and an empty `.nojekyll` file to that branch.
 
 ## Assets and licensing
 
