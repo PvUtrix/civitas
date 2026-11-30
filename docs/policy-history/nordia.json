@@ -6,5 +6,13 @@
     "title": "Pilot rural clinic transport",
     "decision": "The health council funded a weekday shuttle between two rural districts and their clinics.",
     "reason": "The district survey identified travel time as a barrier to primary care."
+  },
+  {
+    "id": "NOR-012",
+    "date": "2047-10-03",
+    "outcome": "Expanded",
+    "title": "Extend clinic shuttles to weekends",
+    "decision": "The health council expanded NOR-008 to include weekend journeys and accessible pickup points.",
+    "reason": "The pilot review found that weekday service missed residents with shift work."
   }
 ]

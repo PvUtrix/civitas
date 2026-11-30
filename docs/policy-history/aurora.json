@@ -6,5 +6,13 @@
     "title": "Open the public services ledger",
     "decision": "The assembly required quarterly publication of service spending by department.",
     "reason": "Residents asked how appropriations translated into delivered services."
+  },
+  {
+    "id": "AUR-017",
+    "date": "2047-09-14",
+    "outcome": "Amended",
+    "title": "Protect small groups in spending reports",
+    "decision": "The assembly amended AUR-014 to combine small reporting groups before publishing the ledger.",
+    "reason": "An independent review found that narrow breakdowns could identify individual service users."
   }
 ]

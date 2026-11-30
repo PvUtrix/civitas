@@ -6,5 +6,13 @@
     "title": "Publish parliamentary agendas",
     "decision": "Parliament required advance publication of committee agendas and a public comment period.",
     "reason": "Residents requested time to review legislation before committee votes."
+  },
+  {
+    "id": "SOL-027",
+    "date": "2047-11-30",
+    "outcome": "Adopted",
+    "title": "Public expression law adopted",
+    "decision": "Parliament approved new limits on public expression, triggering the notification on Alexander’s registry overview.",
+    "reason": "Sponsors cited public order. Residents challenged the limits on expression and requested a rights review."
   }
 ]

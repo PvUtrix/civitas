@@ -6,5 +6,13 @@
     "title": "Pilot a single business filing",
     "decision": "The enterprise council introduced one registration form for new cooperatives and sole traders.",
     "reason": "Founders reported submitting the same information to three offices."
+  },
+  {
+    "id": "LIB-016",
+    "date": "2047-11-07",
+    "outcome": "Rejected",
+    "title": "Require a home address in the public register",
+    "decision": "The council rejected a proposed addition to LIB-011. The single filing continues with a public service contact.",
+    "reason": "Consultation found that publishing home addresses would expose sole traders to unnecessary privacy risks."
   }
 ]
