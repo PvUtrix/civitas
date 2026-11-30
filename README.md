@@ -21,6 +21,8 @@ Use Node.js 22.12 or later. Run `npm ci` and `npm run dev`, then open the local 
 
 ## Try the simulation
 
+[Open the Civitas registry on GitHub Pages](https://pvutrix.github.io/civitas/)
+
 Open the marketplace, compare Aurora, Nordia and Liberta, and review a social contract. Choose a residence plan and a reason for leaving, then accept the demo agreement. Membership history persists in this browser’s local storage. No accounts or personal details are required.
 
 The original stories describe 23 offers. The prototype implements the three specified alternatives. Values matches, rates, allocations, governance figures and stewardship proposals are illustrative. Solaria’s rate and service scores are sample inputs. The manifesto and governance documents distinguish agreed principles from proposed mechanisms and open questions.
