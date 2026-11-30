@@ -10,7 +10,7 @@ An open thought experiment about choosing one's state independently of birthplac
 - [Universal rights](docs/universal-human-rights.md)
 - [Territorial governance](docs/territorial-governance.md)
 - [Product specification](docs/product-specification.md)
-- [Roadmap](ROADMAP.md)
+- [Roadmap to a decentralized global federation](ROADMAP.md)
 - [Research comparison with related governance projects](research/related-governance-projects.md)
 - [Stories](stories/)
 - [Film prompts](film/video-prompts.md)
