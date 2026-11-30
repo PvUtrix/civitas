@@ -6,6 +6,7 @@ An open thought experiment about choosing one's state independently of birthplac
 
 - [Manifesto](docs/manifesto.md)
 - [Government as Code](docs/government-as-code.md)
+- [Example policy histories](docs/policy-history/)
 - [Universal rights](docs/universal-human-rights.md)
 - [Territorial governance](docs/territorial-governance.md)
 - [Product specification](docs/product-specification.md)

@@ -266,6 +266,7 @@ function App() {
                     Solaria’s parliament has approved new limits on public
                     expression.
                   </p>
+                  <a className="inline-link" href="#code/Solaria">Read Solaria’s policy history</a>
                   {button("Explore alternatives", "market")}
                 </section>
               </div>
@@ -460,7 +461,7 @@ function App() {
               ) : page === "territory" ? (
                 <Territory />
               ) : page === "code" ? (
-                <Research />
+                <Research country={selected?.name ?? current.name} />
               ) : (
                 <p>
                   Return to the <a href="#overview">registry overview</a>.
@@ -558,6 +559,7 @@ function Review({
           );
         })}
       </div>
+      <a className="inline-link" href={"#code/" + s.name}>Read {s.name}’s policy history</a>
       <Terms s={s} />
       {button("Model taxes in " + s.name, "tax/" + s.name)}
       {s !== current && (

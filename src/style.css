@@ -794,3 +794,7 @@ summary {
   .crumb { min-width: 0; }
   .crumb > span, .crumb > svg { display: none; }
 }
+
+.policy-timeline li {border-top:1px solid #dce2d9;padding:16px 0 6px}
+.policy-timeline li h3 {margin-top:6px}
+.notice .inline-link {font-size:12px;margin-bottom:8px}
